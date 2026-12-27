@@ -29,10 +29,8 @@ This project is being evaluated for integration into the current ecosystem. The 
 
 - Phone: (219) 488-2689
 - Email: info@zoseco.com
-- Eric Zosso: eric@zoseco.com
 
 ## Repository
 
 - **Created**: March 19, 2025
 - **Organization**: [Zoseco Incorporated](https://zoseco.com)
-- **Part of**: The [ericzosso.com](https://ericzosso.com) ecosystem
